@@ -22,18 +22,6 @@ const items: TimelineItem[] = [
     type: 'education'
   },
   {
-    id: 2,
-    title: "Electronic Health Record System",
-    subtitle: "Academic Project",
-    period: "2024 - 2025",
-    description: [
-      "Managed and maintained structured employee-like data records with high accuracy",
-      "Coordinated workflows among team members to improve process efficiency",
-      "Applied documentation and data organization practices aligned with HR functions"
-    ],
-    type: 'project'
-  },
-  {
     id: 3,
     title: "B.Sc. Computer Science (AI & Data Science)",
     subtitle: "Dr. SNS Rajalakshmi College of Arts and Science",
