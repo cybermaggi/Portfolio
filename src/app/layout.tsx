@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Syncra HR | Meganathan P',
+  title: 'Meganathan P | HR & Administration',
   description: 'Personal portfolio of Meganathan P, a technical-edge HR & Administration Professional.',
 };
 

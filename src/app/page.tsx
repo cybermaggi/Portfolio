@@ -35,8 +35,8 @@ export default function Home() {
       {/* Sticky Navigation */}
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background/80 backdrop-blur-md py-3 border-b border-primary/10' : 'bg-transparent py-6'}`}>
         <nav className="container mx-auto px-6 flex items-center justify-between">
-          <div className="font-headline font-bold text-xl tracking-tighter text-glow">
-            SYNCRA<span className="text-primary">HR</span>
+          <div className="font-headline font-bold text-xl tracking-tighter text-glow uppercase">
+            Meganathan<span className="text-primary">.</span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-mono uppercase tracking-widest">
             <a href="#about" className="hover:text-primary transition-colors">About</a>
@@ -235,7 +235,7 @@ export default function Home() {
             <span className="hover:text-primary cursor-pointer transition-colors">Privacy Policy</span>
             <span className="hover:text-primary cursor-pointer transition-colors">Digital Portfolio</span>
           </div>
-          <div>Built with <span className="text-primary">Syncra-3D</span> technology.</div>
+          <div>Built with <span className="text-primary">Custom-3D</span> technology.</div>
         </div>
       </footer>
     </div>
