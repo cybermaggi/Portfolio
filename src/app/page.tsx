@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { ThreeHero } from "@/components/canvas/ThreeHero";
 import { SectionHeading } from "@/components/portfolio/SectionHeading";
 import { SkillCard } from "@/components/portfolio/SkillCard";
-import { FitAnalyst } from "@/components/portfolio/FitAnalyst";
 import { Timeline } from "@/components/portfolio/Timeline";
 import { Counter } from "@/components/portfolio/AchievementCounter";
 import { Button } from "@/components/ui/button";
@@ -15,14 +14,10 @@ import {
   Linkedin, 
   ChevronRight, 
   Users, 
-  Database, 
-  ShieldCheck, 
-  FileCheck,
   Cpu,
-  Brain,
   Code,
-  Award,
-  BookOpen
+  BookOpen,
+  Award
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -47,7 +42,6 @@ export default function Home() {
             <a href="#about" className="hover:text-primary transition-colors">About</a>
             <a href="#skills" className="hover:text-primary transition-colors">Skills</a>
             <a href="#experience" className="hover:text-primary transition-colors">Experience</a>
-            <a href="#fit-analyst" className="hover:text-primary transition-colors">AI Match</a>
             <a href="#contact" className="hover:text-primary transition-colors">Contact</a>
           </div>
           <Button variant="outline" size="sm" className="border-primary/50 text-primary hover:bg-primary/10 font-mono">
@@ -170,18 +164,6 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <SectionHeading title="Professional Journey" subtitle="Academic foundations and project implementations." />
           <Timeline />
-        </div>
-      </section>
-
-      {/* AI Fit Analyst */}
-      <section id="fit-analyst" className="py-32 bg-primary/5 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2" />
-        <div className="container mx-auto px-6 relative z-10">
-          <SectionHeading 
-            title="AI Match Analysis" 
-            subtitle="Let our GenAI system map my profile to your specific job requirements."
-          />
-          <FitAnalyst />
         </div>
       </section>
 

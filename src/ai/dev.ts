@@ -1,4 +1,4 @@
 import { config } from 'dotenv';
 config();
 
-import '@/ai/flows/recruiter-job-fit-analysis-flow.ts';
+// AI flows can be registered here for the Genkit developer UI.
